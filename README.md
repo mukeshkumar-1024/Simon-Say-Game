@@ -10,8 +10,7 @@ The classic memory game, built with HTML, CSS and vanilla JavaScript. The game f
 
 ## Screenshot
 
-<!-- Take a screenshot, save it as docs/screenshot.png, then uncomment: -->
-<!-- ![Simon Says](docs/screenshot.png) -->
+![Simon Says](docs/screenshot.png)
 
 ## How it works
 
