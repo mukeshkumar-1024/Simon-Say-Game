@@ -2,7 +2,9 @@
 
 The classic memory game, built with HTML, CSS and vanilla JavaScript. The game flashes a sequence, you repeat it, and each round adds one more step.
 
-**Live demo:** _(enable GitHub Pages on this repo and put the link here)_
+**Live demo:** https://simon-say-game-1mx0.onrender.com
+
+> Hosted on Render's free tier, which sleeps when idle — the first load can take up to a minute. After that it is quick.
 
 ---
 
@@ -28,11 +30,6 @@ cd Simon-Say-Game
 open index.html        # or just double-click the file
 ```
 
-## Publish it
-
-1. Repo → **Settings** → **Pages**
-2. **Source**: Deploy from a branch · Branch **main** · folder **/ (root)** · **Save**
-3. Live at `https://mukeshkumar-1024.github.io/Simon-Say-Game/`
 
 ## Things I would still like to add
 
